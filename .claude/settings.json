@@ -1,4 +1,5 @@
 {
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
     "allow": [
       "Read",
@@ -11,13 +12,30 @@
       "Bash(npm run format*)"
     ],
     "deny": [
-      "Edit(./**/*.meta)",
-      "Edit(./**/*.unity)",
-      "Edit(./**/*.prefab)",
-      "Edit(./**/*.asset)",
-      "Edit(./**/*.mat)",
-      "Edit(./Packages/packages-lock.json)",
-      "Edit(./ProjectSettings/**)"
+      "Edit(/Assets/**/*.meta)",
+      "Edit(/Assets/**/*.unity)",
+      "Edit(/Assets/**/*.prefab)",
+      "Edit(/Assets/**/*.asset)",
+      "Edit(/Assets/**/*.mat)",
+      "Edit(/Assets/**/*.anim)",
+      "Edit(/Assets/**/*.controller)",
+      "Edit(/Assets/**/*.overrideController)",
+      "Edit(/Assets/**/*.physicMaterial)",
+      "Edit(/Assets/**/*.physicsMaterial2D)",
+      "Edit(/Assets/**/*.playable)",
+      "Edit(/Assets/**/*.mask)",
+      "Edit(/Assets/**/*.brush)",
+      "Edit(/Assets/**/*.flare)",
+      "Edit(/Assets/**/*.fontsettings)",
+      "Edit(/Assets/**/*.guiskin)",
+      "Edit(/Assets/**/*.giparams)",
+      "Edit(/Assets/**/*.preset)",
+      "Edit(/Assets/**/*.lighting)",
+      "Edit(/Assets/**/*.signal)",
+      "Edit(/Assets/**/*.spriteatlas)",
+      "Edit(/Assets/**/*.terrainlayer)",
+      "Edit(/Packages/packages-lock.json)",
+      "Edit(/ProjectSettings/**)"
     ],
     "defaultMode": "default"
   }
